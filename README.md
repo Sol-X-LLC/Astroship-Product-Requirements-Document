@@ -56,7 +56,7 @@ This document defines both the business and engineering requirements for Astrosh
 
 <a id="sec-1-1-requirement-identifiers" name="sec-1-1-requirement-identifiers"></a>
 #### 1.1	Requirement Identifier 
-Each requirement has a unique identifier according to the following structure: Domain-<Number>[Tag]{Author} (e.g. SYSA-001[QC]{Blaze S} = System Attribute #1 regarding Quality Control authored by Blaze Sanders). 
+Each requirement has a unique identifier according to the following structure: Domain-\<Number>\[Tag]{Author} (e.g. SYSA-001[QC]{Blaze S} = System Attribute #1 regarding Quality Control authored by Blaze Sanders). Missing / out of order \<Number> metadata is ok, and is to be expected as [dumb requirements](https://www.youtube.com/watch?v=Njard7GDNXM) are added or subtracted.
 
 Where Domain will be one of the following: CERT (certification), ELEC (electrical), MECH (mechanical), INTE (external interface), PROJ (project management), REGU (regulatory), SOFT (software), SYSA (system attribute). <br>
 
