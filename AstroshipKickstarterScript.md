@@ -1,78 +1,164 @@
 # Astroship Kickstarter Script
 
-The average Kickstarter video is around two minutes, and a slow professional narration is ~125 words/min. Thus this script is ~250 words long, with a 6 second title card and 9 second end card. Keep ~2 seconds of silence at each section break — it makes the read feel confident, not rushed.
+## Script v2026.4 — Mor production draft
 
-Blaze's Past Two Kickstarter Video:
+Revised 2026-12-23 from Mor Elhanati's Studio Pele proposal and the ATLAS Simulators reference video: https://youtu.be/2Dox1AFbl8s
 
-1. https://www.engineering.com/nasa-engineer-to-fire-tiny-death-star-into-space/
-2. https://www.kickstarter.com/projects/1035872323/spacevr-step-into-space/description
+Target runtime: **2:35–2:45** with approximately **258 spoken words**. The structure follows Mor's proposed mix of roughly 15–20 seconds of cinematic animation, 40–50 seconds of live action, 60–70 seconds of gameplay, and 25–30 seconds of motion graphics, with overlaps between gameplay and graphics.
 
-Kickstarter Marketing Companies:
-1. https://crowdfund-architects.lovable.app (BAD)
+Creative direction: borrow the ATLAS film's cinematic 3D product storytelling—scale, slow orbital camera moves, clean HUD-style overlays, and one capability revealed at a time—then puncture the epic tone with deadpan living-room humor. All ships, sounds, music, and visual language must be original to Astroship.
 
-## Script v2026.3
+`{}` = on-screen text. `[CONFIRM]` = do not record or lock graphics until Blaze confirms the claim, name, date, or link.
 
-Refined 2026-11-16 from the ATP ad read (`ATP_AstroshipAdRead.md`, committed to main the same day) and the actual Kickstarter tiers (creator-view screenshot, 2026-10-28, all tiers 0 backers, Late Pledges enabled).
+### [0:00–0:12] Cinematic cold open — animation
 
-Runtime ~2:07–2:12 spoken using 265 spoken words at a slow professional read (~120–125 wpm)
+Deep space. A small Astroship vessel slips behind an asteroid as a rival ship sweeps a radar beam across the rocks. The camera pushes in slowly, ATLAS-style, as grid lines and range markers fade over the asteroid field. A radar ping sounds. Blaze's ship ducks lower behind the asteroid. A second ping sounds, closer. Cut on the ping.
 
-Read at a calm, unhurried pace. Leave a beat of silence at each section break.
+No dialogue. Music: large, serious, orchestral. Sound design carries the joke before the audience knows there is one.
 
-The final end card holds 9 seconds over music, no voiceover.
+### [0:12–0:24] Living-room reveal — live action
 
-{} = ON SCREEN TEXT
+Match cut to the same ping coming from a phone. Pull back: Blaze is hiding behind a couch, phone in hand. Across the room, [Opponent/co-creator name] sits calmly with the other phone.
 
-[0:00–0:12] HOOK — Hero gameplay montage, music swells:
+**[Opponent/co-creator name]:** “Found you.”
 
-"Hello World. Sol-X has launched Astroship on Kickstarter — a multiplayer, two or three-dimensional grid based battle game for friends, family, and enemies, for iPhone Duo. Everybody has that one person they love to beat, here is your chance! The 100% free Apple TestFlight beta is live now, but ends the same time at Kickstarter!"
+Blaze peeks over the couch.
 
-{www.astroshio.store/beta}
+**Blaze:** “You found my couch. My fleet is another story.”
 
-[0:12–0:54] THE GAME — Gameplay montage: placing fleets, calling shots, showing hits, deploying RADAR:
+Title smash over the two players and their phones:
 
-"You hide your seven ship fleet on a 2D outer space grid, call your shots with your finger or Apple Pencil, and scan for your opponents fleet before they find you. Only after you have scanned your opponent's entire fleet do you decide if peace or war is the final outcome (Star Trek style). Play side by side with a friend, across the world, or above Earth using Apple Game Center for bragging rights on the online leaderboard. The $4 Astroship Pro Kickstarter reward unlocks multiplayer and every level FOREVER."
+{ASTROSHIP}
 
-{3D using the Duo hinge, Apple Pencil USB-C only Wi-Fi, cellular or Starlink}
+{Friends. Family. Enemies.}
 
-[0:54–1:22] WHY IT'S DIFFERENT — Theme unlocks, accessibility settings, device lineup:
+### [0:24–0:55] The same match — gameplay from both phones
 
-"The one rule we'll never break: no ads. Ever. Not on the grid, not anywhere. The backend servers will also be 100% open source forever, yours to keep and use even if Sol-X goes out of business. We built Astroship to be accessible to colour-blind and deaf players from day one, because it make the game better for everyone.
+Follow the same match from both devices. Split-screen and over-the-shoulder shots alternate so the audience always knows who can see what. Show the seven-ship fleet being hidden, the Duo opening, the grid gaining depth, shots being called by finger and Apple Pencil, radar sweeping, hits landing, and the final hidden ship being narrowed down.
 
-[1:22–1:50] WHY KICKSTARTER — Roadmap graphic, beta footage:
+**Blaze (voiceover):** “Astroship is a multiplayer grid battle game for iPhone Duo. Hide seven ships on a two-dimensional grid—or open the Duo and hunt in three dimensions. One screen guards your fleet. The other is for the hunt. Tap or use Apple Pencil to call your shots, deploy radar, and scan your opponent's entire fleet before they scan yours.”
 
-"Stretch goal: iPhone 17 or newer and Apple TV, with sand and fire skins for the grid. Optimized for the iPhone Duo: one screen for your fleet, one for the hunt. We launch on the App Store in April 2027, eight weeks after the Kickstarter ends. We're raising $42,067 to enable this tiny independent team to polish the game with more themes, more levels, and whimsy."
+On-screen labels appear one at a time, in the clean capability-reveal style of the ATLAS reference:
 
-[1:50–2:08] THE ASK — Reward tiers on screen, end card with campaign URL:
+{7-ship fleet}
 
-"Back us today at $4 for Astroship Pro. After the official launch in May 2027 Astroship Pro is $4.69, with a two-week free trial. Live long and prosper — help us finish the fleet."
+{2D or 3D grid}
 
-{$4 for Astroship Pro, $8 for two Astroship Pro iOS offer codes, and $2 for your name in the game as a backer}
+{One screen for your fleet. One for the hunt.}
 
-[2:08–2:17] END CARD — QR Code and www.astroship.store/kickstarter link to share on social media:
+{Radar scan}
 
-{Please share this QR code and astroship.store/kickstarter link with everyone you plan to beat in Astroship}
+### [0:55–1:12] Peace or war? — gameplay cliffhanger
 
-{Blaze (ex-NASA engineer that loves Swift and having fun Mark Rober style)}
-{Carey (work experience and stuff)}
-{Ahmed (work experience and stuff)}
-{Fahad (work experience and stuff)}
+The opponent's radar completes the scan. The last ship is located. Two large choices appear on the phone: **PEACE** and **WAR**. The music stops. A finger hovers between them.
 
+**Blaze (voiceover):** “Then comes the choice no ordinary grid battle gives you: peace… or war?”
 
-## Key points to hit
+Cut to [Opponent/co-creator name], still deciding.
 
-1. **ONE-LINE PITCH** — genre + core fantasy, ~12 words
-2. **CORE LOOP** — what the player actually does minute to minute
-3. **STANDOUT FEATURE** — the headline system: scan the whole seven-ship fleet, then choose peace or war
-4. **THE THING NO OTHER GAME DOES** — the differentiator: 3D grid on the Duo hinge, blind / deaf / colorblind-friendly from day one, no ads ever
-5. **LAUNCH LINE** — platform(s) + date: iPhone Duo, App Store April 2027; iPhone 17 or newer and Apple TV as a stretch goal
-6. **TEAM / TIMEFRAME / BY HAND** — who's making it, how long, what makes it crafted
-7. **WHAT THE $42,067 FUNDS** — 2–3 specific things the money buys: more themes, more levels, polish
-8. **SIGNATURE REWARD** — the headline backer perk: $4 Astroship Pro
-9. **LEGAL** - Do not promise TestFlight access as a reward (Apple bars it for crowdfunding); "exclusive backer offer code at launch" is the safe phrasing.
+**[Opponent/co-creator name]:** “I'm thinking.”
 
-## Verify before recording
-1. **$42,067 goal with business wise reward tiers** — https://www.icloud.com/numbers/0a0JPLabwSvfug-6qehSEajww
-2. **May 2027 launch** - About eight weeks after the Kickstarter ends
-3. **TestFlight beta is live** — Only say it if the build actually shipped; TestFlight is not promised as a reward anywhere in the script (Apple bars it for crowdfunding); the beta link is informational only.
-4. **$4.69 Pro "unlocks forever"** — Confirm the "forever" wording holds for Kickstarter backers and for post-launch buyers before recording.
-5. **iPhone 17 or newer and Apple TV stretch goal** —  Confirm the scope (non-Duo iPhone support, Apple TV) is tied to that stretch goal
+Do not show the choice yet.
+
+### [1:12–1:38] Meet the makers — live action to camera
+
+Blaze and [Opponent/co-creator name] sit side by side with their phones, still in the middle of the match. Keep the delivery dry and natural rather than announcer-like.
+
+**Blaze:** “Hello, world. I'm Blaze Sanders, an ex-NASA engineer building Astroship with [Name] at Sol-X.”
+
+**[Name]:** “We wanted the tension of a starship duel and the trash talk of game night—side by side, across the world, or anywhere with a 0.5 Mbps connection.”
+
+**Blaze:** “Play through Game Center over Wi-Fi, cellular, or Starlink. And one rule we'll never break: no ads. Ever.”
+
+Quick gameplay inserts under the connection line: local play on the couch, an online match starting, and the leaderboard.
+
+{Wi-Fi · Cellular · Starlink}
+
+{Apple Game Center}
+
+{No ads. Ever.}
+
+### [1:38–2:02] Why Astroship is different — gameplay and motion graphics
+
+Return to the match. Show accessibility settings, theme changes, and the grid transforming as animated cards slide in beside the gameplay. Keep each claim visual and specific.
+
+**[Name] (voiceover):** “Astroship is designed from day one for colorblind players and for play that doesn't depend on sound. Unlock themes as you climb. If we hit our stretch goal, we'll bring Astroship to iPhone 17 or newer and Apple TV, with sand and fire grid skins. And our backend will be open source, so Astroship can outlive our servers.”
+
+{Colorblind-friendly}
+
+{Playable without relying on sound}
+
+{Unlockable themes}
+
+{Stretch goal: iPhone 17 or newer + Apple TV}
+
+{Open-source backend}
+
+### [2:02–2:25] Why Kickstarter — makers, beta, and rewards
+
+Blaze speaks to camera while reward cards animate beside him in pixel art. Intercut short, real beta gameplay so the campaign feels like a game that already exists, not a promise floating in space.
+
+**Blaze:** “We're raising $42,067 to add more themes, more levels, and the polish a tiny independent team can only buy with your help. Back Astroship Pro for $4, bring a rival with the $8 two-player rocket-skin pack, or put your name in the game for $2.”
+
+Reward cards:
+
+{$4 — Astroship Pro}
+
+{$8 — Two-player game + rocket skins}
+
+{$2 — Your name in the game}
+
+Small lower-third, only if the beta build and link are confirmed live at recording time:
+
+{Free beta: astroship.store/beta} `[CONFIRM]`
+
+### [2:25–2:40] The answer — animation, call to action, and end card
+
+One last radar ping takes us back to the asteroid. The rival ship has Blaze's vessel locked. On the opponent's phone, the finger finally moves toward **WAR**. An alarm sounds. Cut to black before anything fires.
+
+**Blaze (voiceover):** “Back Astroship today. Then decide for yourself: peace… or war?”
+
+End card holds over music. No further voiceover.
+
+{ASTROSHIP}
+
+{Back us on Kickstarter}
+
+{[Kickstarter campaign QR code and URL — CONFIRM]}
+
+{[Team credits — CONFIRM names and roles]}
+
+## Production notes for Mor
+
+- Capture one continuous, legible match from both phones so the opening gag, gameplay explanation, peace-or-war cliffhanger, and final callback all belong to the same story.
+- Record clean screen captures without notifications, plus over-the-shoulder live-action shots that show hands, the Duo hinge, finger input, and Apple Pencil input.
+- Keep the cinematic opening and closing animation original to Astroship. The ATLAS reference is for camera language, scale, pacing, and capability reveals—not for copying its subject, assets, or branding.
+- Use the radar ping as the sound bridge between animation, living room, gameplay, and the final callback.
+- Prepare a 20–30 second vertical teaser from the couch reveal, one radar scan, the peace-or-war choice, and the end card.
+- Deliver the main video with burned-in subtitles and a separate caption file if agreed in the production terms.
+
+## Assets Blaze needs to supply
+
+- Final names, roles, and one-line credits for everyone appearing on camera or named on the end card.
+- Screen recordings of the same match from both phones, including fleet placement, 2D and 3D grid views, radar, hits, accessibility settings, themes, and the peace-or-war choice.
+- Current Astroship logo, ship art, grid art, reward art, and approved color palette.
+- Final Kickstarter campaign URL and QR code.
+- Confirmed reward names, prices, contents, delivery estimates, and Astroship Pro entitlement wording.
+
+## Verify before recording or locking graphics
+
+- **Campaign and launch dates:** Mor's proposal assumes a mid-March 2027 campaign, while other Astroship documents contain different launch timing. This draft avoids a specific launch month until Blaze confirms the campaign window and App Store date.
+- **$42,067 goal:** Confirm this is the final public Kickstarter goal.
+- **Astroship Pro entitlement:** Confirm exactly what the $4 Kickstarter reward unlocks and whether “forever” is accurate before using that word on screen or in voiceover.
+- **Beta claim and link:** Only show “Free beta: astroship.store/beta” if the build is actually available when the video publishes. Do not promise TestFlight access as a Kickstarter reward.
+- **Accessibility claims:** Confirm the shipped colorblind and sound-independent features before recording those lines.
+- **Open-source backend claim:** Confirm the license, repository, and self-hosting scope before saying Astroship can outlive Sol-X servers.
+- **Stretch goal:** Confirm iPhone 17 or newer, Apple TV, and the sand and fire grid skins are all tied to the same stretch goal.
+- **Connection claim:** Confirm the 0.5 Mbps minimum and Game Center, Wi-Fi, cellular, and Starlink wording against the current build.
+- **Team credits:** Replace every `[Name]` and credit placeholder with confirmed people and roles. Do not use placeholder biographies in the finished video.
+
+## Reference links from the previous draft
+
+- Blaze's past Kickstarter video coverage: https://www.engineering.com/nasa-engineer-to-fire-tiny-death-star-into-space/
+- Blaze's past Kickstarter campaign: https://www.kickstarter.com/projects/1035872323/spacevr-step-into-space/description
+- Mor Elhanati / Studio Pele ATLAS Simulators reference: https://youtu.be/2Dox1AFbl8s
