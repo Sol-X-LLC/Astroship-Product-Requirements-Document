@@ -14,17 +14,17 @@ Creative direction: borrow the ATLAS film's cinematic 3D product storytelling—
 
 Deep space. A small Astroship vessel slips behind an asteroid as a rival ship sweeps a radar beam across the rocks. The camera pushes in slowly, ATLAS-style, as grid lines and range markers fade over the asteroid field. A radar ping sounds. Blaze's ship ducks lower behind the asteroid. A second ping sounds, closer. Cut on the ping.
 
-No dialogue. Music: large, serious, orchestral. Sound design carries the joke before the audience knows there is one.
+Music: large, serious, orchestral. Sound design carries the joke before the audience knows there is one.
 
 ### [0:12–0:24] Living-room reveal — live action
 
-Match cut to the same ping coming from a phone. Pull back: Blaze is hiding behind a couch, phone in hand. Across the room, [Opponent/co-creator name] sits calmly with the other phone.
+Match cut to the same ping coming from a phone. Pull back: Blaze is hiding behind a couch, phone in hand. Across the room, Ahmed sits calmly with the other phone.
 
-**[Opponent/co-creator name]:** “Found you.”
+**Ahmed:** “Found you.”
 
 Blaze peeks over the couch.
 
-**Blaze:** “You found my couch. My fleet is another story.”
+**Blaze:** “You found my T-ship. My Turn!”
 
 Title smash over the two players and their phones:
 
@@ -36,13 +36,13 @@ Title smash over the two players and their phones:
 
 Follow the same match from both devices. Split-screen and over-the-shoulder shots alternate so the audience always knows who can see what. Show the seven-ship fleet being hidden, the Duo opening, the grid gaining depth, shots being called by finger and Apple Pencil, radar sweeping, hits landing, and the final hidden ship being narrowed down.
 
-**Blaze (voiceover):** “Astroship is a multiplayer grid battle game for iPhone Duo. Hide seven ships on a two-dimensional grid—or open the Duo and hunt in three dimensions. One screen guards your fleet. The other is for the hunt. Tap or use Apple Pencil to call your shots, deploy radar, and scan your opponent's entire fleet before they scan yours.”
+**Blaze (voiceover):** “Astroship is a multiplayer grid battle game designed for iPhone Duo, but capatitable with iPhone TODO and newer. Hide seven ships on a two-dimensional grid. Use your finger or Apple Pencil to call your shots, deploy radar, and scan your opponent's entire fleet before they scan yours.”
 
 On-screen labels appear one at a time, in the clean capability-reveal style of the ATLAS reference:
 
 {7-ship fleet}
 
-{2D or 3D grid}
+{2D grid}
 
 {One screen for your fleet. One for the hunt.}
 
@@ -54,15 +54,15 @@ The opponent's radar completes the scan. The last ship is located. Two large cho
 
 **Blaze (voiceover):** “Then comes the choice no ordinary grid battle gives you: peace… or war?”
 
-Cut to [Opponent/co-creator name], still deciding.
+Cut to Ahmed, still deciding.
 
-**[Opponent/co-creator name]:** “I'm thinking.”
+**Ahmed:** “I'm thinking.”
 
 Do not show the choice yet.
 
 ### [1:12–1:38] Meet the makers — live action to camera
 
-Blaze and [Opponent/co-creator name] sit side by side with their phones, still in the middle of the match. Keep the delivery dry and natural rather than announcer-like.
+Blaze and Ahmed sit side by side with their phones, still in the middle of the match. Keep the delivery dry and natural rather than announcer-like.
 
 **Blaze:** “Hello, world. I'm Blaze Sanders, an ex-NASA engineer building Astroship with [Name] at Sol-X.”
 
